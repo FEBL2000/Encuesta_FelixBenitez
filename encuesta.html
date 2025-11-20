@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Encuesta</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <div class="form-container">
+    <h1>Formulario de Encuesta</h1>
+
+    <form id="encuestaForm">
+      <label for="musica">Gustos Musicales:</label>
+      <input type="text" id="musica" name="musica">
+
+      <label for="deportes">Gustos Deportivos:</label>
+      <input type="text" id="deportes" name="deportes">
+
+      <label for="estudios">Estudios:</label>
+      <input type="text" id="estudios" name="estudios">
+
+      <label for="laborales">Laborales:</label>
+      <input type="text" id="laborales" name="laborales">
+
+      <label for="otros">Otros:</label>
+      <textarea id="otros" name="otros"></textarea>
+
+      <button type="submit">Enviar Encuesta</button>
+    </form>
+
+    <div class="botones">
+      <button onclick="location.href='index.html'">Inicio</button>
+      <button onclick="location.href='datos.html'">Formulario de Datos Personales</button>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
